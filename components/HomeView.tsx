@@ -197,7 +197,7 @@ export function HomeView({ events }: { events: LaEvent[] }) {
         </div>
       </div>
 
-      <div
+      <main
         ref={scrollRef}
         className="min-h-0 flex-1 overflow-y-auto overscroll-contain"
         style={{ WebkitOverflowScrolling: "touch" }}
@@ -231,7 +231,7 @@ export function HomeView({ events }: { events: LaEvent[] }) {
       ) : (
         <EventList groups={groups} dateTop={0} />
       )}
-      </div>
+      </main>
 
       {filterOpen && (
         <FiltersOverlay
